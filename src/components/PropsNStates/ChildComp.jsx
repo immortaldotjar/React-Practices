@@ -2,6 +2,7 @@
 
 const ChildComp = ({count, countfunc}) => {
     
+
     return (
         <div>
             <h1>{count}</h1>

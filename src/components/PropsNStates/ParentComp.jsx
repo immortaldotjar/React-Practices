@@ -1,5 +1,7 @@
 import React, { useState } from 'react'
 
+import { Fragment } from 'react'
+
 import ChildComp from './ChildComp'
 
 const ParentComp = () => {
@@ -7,12 +9,12 @@ const ParentComp = () => {
 
     return (
         <>
-        
             <ChildComp count={count} countfunc={setCount}/>
-
+            <ChildComp count={count} countfunc={setCount}/>
         </>
+
     )
 
 }
-
 export default ParentComp
+
